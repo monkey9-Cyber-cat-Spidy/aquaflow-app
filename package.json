@@ -1,0 +1,30 @@
+{
+  "name": "aquaflow",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "npm run start --workspace @aquaflow/mobile",
+    "android": "npm run android --workspace @aquaflow/mobile",
+    "admin": "npm run dev --workspace @aquaflow/admin",
+    "build:admin": "npm run build --workspace @aquaflow/admin",
+    "seed:catalog": "tsx scripts/seed-catalog.ts",
+    "deploy:firestore": "npx firebase-tools deploy --only firestore:rules,firestore:indexes",
+    "deploy:functions": "npx firebase-tools deploy --only functions"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "firebase-admin": "^13.5.0",
+    "tsx": "^4.20.6"
+  },
+  "allowScripts": {
+    "@firebase/util@1.15.3": true,
+    "esbuild@0.28.2": true,
+    "protobufjs@7.6.6": true
+  }
+}

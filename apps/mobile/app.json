@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "AquaFlow",
+    "slug": "aquaflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F3F7FC",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      [
+        "expo-notifications",
+        { "icon": "./assets/notification-icon.png", "color": "#2F8BFF", "defaultChannel": "orders" }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-blank.png",
+          "imageWidth": 64,
+          "resizeMode": "contain",
+          "backgroundColor": "#000215",
+          "dark": { "image": "./assets/splash-blank.png", "backgroundColor": "#000215" }
+        }
+      ],
+      "expo-video",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "AquaFlow uses your location to fill in your delivery address."
+        }
+      ]
+    ],
+    "owner": "<your-expo-account>",
+    "extra": {
+      "eas": { "projectId": "<your-eas-project-id>" }
+    },
+    "android": {
+      "package": "com.califnco.aquaflow",
+      "versionCode": 6,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B2A55"
+      },
+      "permissions": ["POST_NOTIFICATIONS", "ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    }
+  }
+}
